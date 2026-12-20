@@ -1,0 +1,38 @@
+name: Update Station Data
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run crawler
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node crawler/harvest.mjs
+
+      - name: Commit if changed
+        run: |
+          git config user.name "crawler-bot"
+          git config user.email "crawler-bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git add data/
+            git commit -m "chore: 爬虫更新站点数据 $(date -u +%F)"
+            git push
+          else
+            echo "数据无变化"
+          fi
