@@ -18,9 +18,7 @@ const SOURCES = [
   { repo: 'AntennaPod/AntennaPod', category: '影音', desc: '开源播客客户端' },
   { repo: 'syncthing/syncthing-android', category: '工具', desc: '开源点对点文件同步' },
   { repo: 'element-hq/element-android', category: '社交', desc: 'Matrix 开源即时通讯' },
-  { repo: 'LibreTube/LibreTube', category: '影音', desc: '开源隐私视频前端' },
   { repo: 'd4rken-org/sdmaid-se', category: '工具', desc: '系统清理维护工具' },
-  { repo: 'aegis-authenticator/authenticator-android', category: '安全', desc: '开源两步验证器' },
   { repo: 'microg/GmsCore', category: '工具', desc: '开源 Google 服务替代' },
 ]
 
@@ -41,7 +39,7 @@ function pickApk(release) {
     if (/armeabi|-v7|32/.test(n)) return 2
     return 3
   }
-  return assets.slice().sort((a, b) => score(a.name) - score(b.name) || (b.size || 0) - (a.size || 0))[0]
+  return assets.slice().sort((a, b) => score(a) - score(b) || (b.size || 0) - (a.size || 0))[0]
 }
 
 async function gh(pathname) {
@@ -59,10 +57,22 @@ async function main() {
   const items = []
   for (const s of SOURCES) {
     try {
-      const rel = await gh(`/repos/${s.repo}/releases/latest`)
-      const apk = pickApk(rel)
+      let rel = await gh(`/repos/${s.repo}/releases/latest`)
+      let apk = pickApk(rel)
       if (!apk) {
-        console.log(`- ${s.repo}: 最新 release 无 apk，跳过`)
+        // 最新 release 没带 apk：往前翻最近 10 个 release，找最近一个有的
+        const list = await gh(`/repos/${s.repo}/releases?per_page=10`)
+        for (const r of list || []) {
+          const a2 = pickApk(r)
+          if (a2) {
+            rel = r
+            apk = a2
+            break
+          }
+        }
+      }
+      if (!apk) {
+        console.log(`- ${s.repo}: 近期 release 均无 apk，跳过`)
         continue
       }
       items.push({
