@@ -1,0 +1,86 @@
+{
+ "updated": "2026-12-20",
+ "source": "内置种子数据（云端爬虫每日更新）",
+ "items": [
+  {
+   "name": "NewPipe",
+   "desc": "YouTube 开源客户端，无广告无追踪",
+   "category": "影音",
+   "url": "https://github.com/TeamNewPipe/NewPipe/releases/latest",
+   "size": "~15MB",
+   "version": ""
+  },
+  {
+   "name": "Termux",
+   "desc": "Android 上的 Linux 终端模拟器",
+   "category": "工具",
+   "url": "https://github.com/termux/termux-app/releases/latest",
+   "size": "~30MB",
+   "version": ""
+  },
+  {
+   "name": "OrganicMaps",
+   "desc": "开源离线地图导航，不依赖 Google",
+   "category": "地图",
+   "url": "https://github.com/organicmaps/organicmaps/releases/latest",
+   "size": "~150MB",
+   "version": ""
+  },
+  {
+   "name": "AntennaPod",
+   "desc": "开源播客客户端",
+   "category": "影音",
+   "url": "https://github.com/AntennaPod/AntennaPod/releases/latest",
+   "size": "~15MB",
+   "version": ""
+  },
+  {
+   "name": "Syncthing",
+   "desc": "开源点对点文件同步",
+   "category": "工具",
+   "url": "https://github.com/syncthing/syncthing-android/releases/latest",
+   "size": "~20MB",
+   "version": ""
+  },
+  {
+   "name": "Element",
+   "desc": "Matrix 开源即时通讯",
+   "category": "社交",
+   "url": "https://github.com/element-hq/element-android/releases/latest",
+   "size": "~80MB",
+   "version": ""
+  },
+  {
+   "name": "LibreTube",
+   "desc": "开源隐私视频前端",
+   "category": "影音",
+   "url": "https://github.com/LibreTube/LibreTube/releases/latest",
+   "size": "~15MB",
+   "version": ""
+  },
+  {
+   "name": "SD Maid SE",
+   "desc": "系统清理维护工具",
+   "category": "工具",
+   "url": "https://github.com/d4rken-org/sdmaid-se/releases/latest",
+   "size": "~20MB",
+   "version": ""
+  },
+  {
+   "name": "Aegis",
+   "desc": "开源两步验证器",
+   "category": "安全",
+   "url": "https://github.com/aegis-authenticator/authenticator-android/releases/latest",
+   "size": "~10MB",
+   "version": ""
+  },
+  {
+   "name": "microG",
+   "desc": "开源 Google 服务替代",
+   "category": "工具",
+   "url": "https://github.com/microg/GmsCore/releases/latest",
+   "size": "~15MB",
+   "version": ""
+  }
+ ]
+}
