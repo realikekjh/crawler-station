@@ -23,6 +23,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
@@ -77,6 +78,7 @@ class MainActivity : ComponentActivity() {
 private const val REMOTE_URL =
     "https://raw.githubusercontent.com/realikekjh/crawler-station/main/data/station.json"
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun StationScreen() {
     val context = LocalContext.current
