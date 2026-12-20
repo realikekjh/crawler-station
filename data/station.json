@@ -1,0 +1,62 @@
+{
+ "updated": "2026-12-20",
+ "source": "crawler-station 云端爬虫 · 7 个应用",
+ "items": [
+  {
+   "name": "NewPipe",
+   "desc": "YouTube 开源客户端，无广告无追踪",
+   "category": "影音",
+   "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
+   "size": "16.2MB",
+   "version": "v0.29.3"
+  },
+  {
+   "name": "termux-app",
+   "desc": "Android 上的 Linux 终端模拟器",
+   "category": "工具",
+   "url": "https://github.com/termux/termux-app/releases/tag/v0.118.3",
+   "size": "33.5MB",
+   "version": "v0.118.3"
+  },
+  {
+   "name": "organicmaps",
+   "desc": "开源离线地图导航，不依赖 Google",
+   "category": "地图",
+   "url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.02-5-android",
+   "size": "63.0MB",
+   "version": "2026.12.02-5-android"
+  },
+  {
+   "name": "syncthing-android",
+   "desc": "开源点对点文件同步",
+   "category": "工具",
+   "url": "https://github.com/syncthing/syncthing-android/releases/tag/1.28.1",
+   "size": "48.7MB",
+   "version": "1.28.1"
+  },
+  {
+   "name": "element-android",
+   "desc": "Matrix 开源即时通讯",
+   "category": "社交",
+   "url": "https://github.com/element-hq/element-android/releases/tag/v1.6.68",
+   "size": "69.1MB",
+   "version": "v1.6.68"
+  },
+  {
+   "name": "sdmaid-se",
+   "desc": "系统清理维护工具",
+   "category": "工具",
+   "url": "https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0",
+   "size": "17.5MB",
+   "version": "v2.3.0-rc0"
+  },
+  {
+   "name": "GmsCore",
+   "desc": "开源 Google 服务替代",
+   "category": "工具",
+   "url": "https://github.com/microg/GmsCore/releases/tag/v0.3.18.252432",
+   "size": "103.5MB",
+   "version": "v0.3.18.252432"
+  }
+ ]
+}
