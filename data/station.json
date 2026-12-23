@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "crawler-station 云端爬虫 · 7 个应用",
  "items": [
   {
@@ -22,9 +22,9 @@
    "name": "organicmaps",
    "desc": "开源离线地图导航，不依赖 Google",
    "category": "地图",
-   "url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.02-5-android",
-   "size": "63.0MB",
-   "version": "2026.12.02-5-android"
+   "url": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.23-1-android",
+   "size": "63.1MB",
+   "version": "2026.12.23-1-android"
   },
   {
    "name": "syncthing-android",
