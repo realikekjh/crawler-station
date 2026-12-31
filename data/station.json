@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "crawler-station 云端爬虫 · 7 个应用",
  "items": [
   {
    "name": "NewPipe",
    "desc": "YouTube 开源客户端，无广告无追踪",
    "category": "影音",
-   "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
-   "size": "16.2MB",
-   "version": "v0.29.3"
+   "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.4",
+   "size": "16.7MB",
+   "version": "v0.29.4"
   },
   {
    "name": "termux-app",
